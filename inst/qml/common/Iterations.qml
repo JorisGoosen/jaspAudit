@@ -24,7 +24,10 @@ import JASP.Widgets
 
 Group
 {
+	property bool	enable:	true
+
 	title:				qsTr("Iterations")
+	enabled:			enable
 	
 	IntegerField
 	{
