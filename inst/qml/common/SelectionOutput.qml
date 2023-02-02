@@ -36,6 +36,5 @@ Group
 	{
 		text: 	qsTr("Descriptive statistics")
 		name: 	"tableDescriptives"
-		debug:	true
 	}
 }
