@@ -2,7 +2,7 @@ Package: jaspAudit
 Type: Package
 Title: Audit Module for JASP
 Version: 0.17.0
-Date: 2023-02-01
+Date: 2023-04-01
 Author: Koen Derks, Jacques de Swart, Eric-Jan Wagenmakers, Jan Wille, and Ruud Wetzels
 Website: https://github.com/jasp-stats/jaspAudit
 Maintainer: Koen Derks <k.derks@nyenrode.nl>
